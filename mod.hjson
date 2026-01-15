@@ -1,0 +1,7 @@
+name: "io-mod"
+displayName: "Interface Overhaul"
+author: "Mods by Jesus"
+description: "Interface improvements and almost useless quality of life features."
+version: 0.1
+minGameVersion: 154
+hidden: false
